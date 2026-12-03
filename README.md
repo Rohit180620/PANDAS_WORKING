@@ -1,0 +1,1 @@
+This repository demonstrates the use of the Pandas library in Python for data manipulation and analysis. It covers DataFrames, data importing and exporting, handling missing values, filtering, sorting, grouping, and statistical operations through practical examples. It aims to build a strong foundation in Python-based data analysis.
